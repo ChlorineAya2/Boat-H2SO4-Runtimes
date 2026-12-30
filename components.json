@@ -1,0 +1,312 @@
+{
+  "abi": "arm64-v8a",
+  "packages": {
+    "graphics": {
+      "files": {
+        "libgl4es_114.so": [
+          "pojav",
+          "lib/arm64-v8a/libgl4es_114.so"
+        ],
+        "libltw.so": [
+          "pojav",
+          "lib/arm64-v8a/libltw.so"
+        ],
+        "libmobileglues.so": [
+          "fcl",
+          "lib/arm64-v8a/libmobileglues.so"
+        ]
+      },
+      "tar": []
+    },
+    "java17": {
+      "files": {
+        "cacio-shared-1.18-SNAPSHOT.jar": [
+          "pojav",
+          "assets/components/caciocavallo17/cacio-shared-1.18-SNAPSHOT.jar"
+        ],
+        "cacio-tta-1.18-SNAPSHOT.jar": [
+          "pojav",
+          "assets/components/caciocavallo17/cacio-tta-1.18-SNAPSHOT.jar"
+        ],
+        "jna/5.13.0/libjnidispatch.so": [
+          "app",
+          "seeds/java17/jna/5.13.0/libjnidispatch.so"
+        ],
+        "jna/5.14.0/libjnidispatch.so": [
+          "app",
+          "seeds/java17/jna/5.14.0/libjnidispatch.so"
+        ],
+        "jna/5.15.0/libjnidispatch.so": [
+          "app",
+          "seeds/java17/jna/5.15.0/libjnidispatch.so"
+        ],
+        "jna/5.16.0/libjnidispatch.so": [
+          "app",
+          "seeds/java17/jna/5.16.0/libjnidispatch.so"
+        ],
+        "jna/5.17.0/libjnidispatch.so": [
+          "app",
+          "seeds/java17/jna/5.17.0/libjnidispatch.so"
+        ],
+        "jna/5.18.0/libjnidispatch.so": [
+          "app",
+          "seeds/java17/jna/5.18.0/libjnidispatch.so"
+        ],
+        "jna/5.19.1/libjnidispatch.so": [
+          "app",
+          "seeds/java17/jna/5.19.1/libjnidispatch.so"
+        ],
+        "jre/lib/libawt_xawt.so": [
+          "pojav",
+          "lib/arm64-v8a/libawt_xawt.so"
+        ],
+        "lwjgl-glfw-classes.jar": [
+          "pojav",
+          "assets/components/lwjgl3/lwjgl-glfw-classes.jar"
+        ]
+      },
+      "tar": [
+        [
+          "pojav",
+          "assets/components/jre-new/universal.tar.xz"
+        ],
+        [
+          "pojav",
+          "assets/components/jre-new/bin-arm64.tar.xz"
+        ]
+      ]
+    },
+    "java21": {
+      "files": {
+        "cacio-shared-1.18-SNAPSHOT.jar": [
+          "pojav",
+          "assets/components/caciocavallo17/cacio-shared-1.18-SNAPSHOT.jar"
+        ],
+        "cacio-tta-1.18-SNAPSHOT.jar": [
+          "pojav",
+          "assets/components/caciocavallo17/cacio-tta-1.18-SNAPSHOT.jar"
+        ],
+        "jna/5.13.0/libjnidispatch.so": [
+          "app",
+          "seeds/java21/jna/5.13.0/libjnidispatch.so"
+        ],
+        "jna/5.14.0/libjnidispatch.so": [
+          "app",
+          "seeds/java21/jna/5.14.0/libjnidispatch.so"
+        ],
+        "jna/5.15.0/libjnidispatch.so": [
+          "app",
+          "seeds/java21/jna/5.15.0/libjnidispatch.so"
+        ],
+        "jna/5.16.0/libjnidispatch.so": [
+          "app",
+          "seeds/java21/jna/5.16.0/libjnidispatch.so"
+        ],
+        "jna/5.17.0/libjnidispatch.so": [
+          "app",
+          "seeds/java21/jna/5.17.0/libjnidispatch.so"
+        ],
+        "jna/5.18.0/libjnidispatch.so": [
+          "app",
+          "seeds/java21/jna/5.18.0/libjnidispatch.so"
+        ],
+        "jna/5.19.1/libjnidispatch.so": [
+          "app",
+          "seeds/java21/jna/5.19.1/libjnidispatch.so"
+        ],
+        "jre/lib/libawt_xawt.so": [
+          "pojav",
+          "lib/arm64-v8a/libawt_xawt.so"
+        ],
+        "lwjgl-glfw-classes.jar": [
+          "pojav",
+          "assets/components/lwjgl3/lwjgl-glfw-classes.jar"
+        ]
+      },
+      "tar": [
+        [
+          "pojav",
+          "assets/components/jre-21/universal.tar.xz"
+        ],
+        [
+          "pojav",
+          "assets/components/jre-21/bin-arm64.tar.xz"
+        ]
+      ]
+    },
+    "java25": {
+      "files": {
+        "cacio-shared-1.19.1-SNAPSHOT.jar": [
+          "fcl",
+          "assets/app_runtime/caciocavallo17/cacio-shared-1.19.1-SNAPSHOT.jar"
+        ],
+        "cacio-tta-1.19.1-SNAPSHOT.jar": [
+          "fcl",
+          "assets/app_runtime/caciocavallo17/cacio-tta-1.19.1-SNAPSHOT.jar"
+        ],
+        "jna/5.13.0/libjnidispatch.so": [
+          "app",
+          "seeds/java25/jna/5.13.0/libjnidispatch.so"
+        ],
+        "jna/5.14.0/libjnidispatch.so": [
+          "app",
+          "seeds/java25/jna/5.14.0/libjnidispatch.so"
+        ],
+        "jna/5.15.0/libjnidispatch.so": [
+          "app",
+          "seeds/java25/jna/5.15.0/libjnidispatch.so"
+        ],
+        "jna/5.16.0/libjnidispatch.so": [
+          "app",
+          "seeds/java25/jna/5.16.0/libjnidispatch.so"
+        ],
+        "jna/5.17.0/libjnidispatch.so": [
+          "app",
+          "seeds/java25/jna/5.17.0/libjnidispatch.so"
+        ],
+        "jna/5.18.0/libjnidispatch.so": [
+          "app",
+          "seeds/java25/jna/5.18.0/libjnidispatch.so"
+        ],
+        "jna/5.19.1/libjnidispatch.so": [
+          "app",
+          "seeds/java25/jna/5.19.1/libjnidispatch.so"
+        ],
+        "lwjgl-glfw-classes.jar": [
+          "app",
+          "seeds/java25/lwjgl-glfw-classes.jar"
+        ],
+        "modern/00-bridge.jar": [
+          "app",
+          "seeds/java25/modern/00-bridge.jar"
+        ],
+        "modern/libfreetype.so": [
+          "fcl",
+          "assets/app_runtime/lwjgl/3.4.1/natives/arm64-v8a/libfreetype.so"
+        ],
+        "modern/liblwjgl.so": [
+          "fcl",
+          "assets/app_runtime/lwjgl/3.4.1/natives/arm64-v8a/liblwjgl.so"
+        ],
+        "modern/liblwjgl_nanovg.so": [
+          "fcl",
+          "assets/app_runtime/lwjgl/3.4.1/natives/arm64-v8a/liblwjgl_nanovg.so"
+        ],
+        "modern/liblwjgl_opengl.so": [
+          "fcl",
+          "assets/app_runtime/lwjgl/3.4.1/natives/arm64-v8a/liblwjgl_opengl.so"
+        ],
+        "modern/liblwjgl_spng.so": [
+          "fcl",
+          "assets/app_runtime/lwjgl/3.4.1/natives/arm64-v8a/liblwjgl_spng.so"
+        ],
+        "modern/liblwjgl_stb.so": [
+          "fcl",
+          "assets/app_runtime/lwjgl/3.4.1/natives/arm64-v8a/liblwjgl_stb.so"
+        ],
+        "modern/liblwjgl_tinyfd.so": [
+          "fcl",
+          "assets/app_runtime/lwjgl/3.4.1/natives/arm64-v8a/liblwjgl_tinyfd.so"
+        ],
+        "modern/liblwjgl_vma.so": [
+          "fcl",
+          "assets/app_runtime/lwjgl/3.4.1/natives/arm64-v8a/liblwjgl_vma.so"
+        ],
+        "modern/libopenal.so": [
+          "fcl",
+          "lib/arm64-v8a/libopenal.so"
+        ],
+        "modern/libshaderc.so": [
+          "fcl",
+          "assets/app_runtime/lwjgl/3.4.1/natives/arm64-v8a/libshaderc.so"
+        ],
+        "modern/libspirv-cross.so": [
+          "fcl",
+          "lib/arm64-v8a/libspirv-cross-c-shared.so"
+        ],
+        "modern/lwjgl-3.4.1-merged-modules.jar": [
+          "fcl",
+          "assets/app_runtime/lwjgl/3.4.1/lwjgl-3.4.1-merged-modules.jar"
+        ],
+        "modern/lwjgl-freetype.jar": [
+          "fcl",
+          "assets/app_runtime/lwjgl/3.4.1/lwjgl-freetype.jar"
+        ],
+        "modern/lwjgl-lwjglx.jar": [
+          "fcl",
+          "assets/app_runtime/lwjgl/3.4.1/lwjgl-lwjglx.jar"
+        ],
+        "modern/lwjgl-nanovg.jar": [
+          "fcl",
+          "assets/app_runtime/lwjgl/3.4.1/lwjgl-nanovg.jar"
+        ],
+        "modern/lwjgl-openal.jar": [
+          "fcl",
+          "assets/app_runtime/lwjgl/3.4.1/lwjgl-openal.jar"
+        ],
+        "modern/lwjgl-shaderc.jar": [
+          "fcl",
+          "assets/app_runtime/lwjgl/3.4.1/lwjgl-shaderc.jar"
+        ],
+        "modern/lwjgl-spng.jar": [
+          "fcl",
+          "assets/app_runtime/lwjgl/3.4.1/lwjgl-spng.jar"
+        ],
+        "modern/lwjgl-spvc.jar": [
+          "fcl",
+          "assets/app_runtime/lwjgl/3.4.1/lwjgl-spvc.jar"
+        ],
+        "modern/lwjgl-stb.jar": [
+          "fcl",
+          "assets/app_runtime/lwjgl/3.4.1/lwjgl-stb.jar"
+        ],
+        "modern/lwjgl-tinyfd.jar": [
+          "fcl",
+          "assets/app_runtime/lwjgl/3.4.1/lwjgl-tinyfd.jar"
+        ],
+        "modern/lwjgl-vma.jar": [
+          "fcl",
+          "assets/app_runtime/lwjgl/3.4.1/lwjgl-vma.jar"
+        ],
+        "modern/lwjgl-vulkan.jar": [
+          "fcl",
+          "assets/app_runtime/lwjgl/3.4.1/lwjgl-vulkan.jar"
+        ],
+        "modern/lwjgl.jar": [
+          "fcl",
+          "assets/app_runtime/lwjgl/3.4.1/lwjgl.jar"
+        ],
+        "sdl/libpojavexec.so": [
+          "fcl",
+          "lib/arm64-v8a/libpojavexec.so"
+        ]
+      },
+      "tar": [
+        [
+          "fcl",
+          "assets/app_runtime/java/jre25/universal.tar.xz"
+        ],
+        [
+          "fcl",
+          "assets/app_runtime/java/jre25/bin-arm64.tar.xz"
+        ]
+      ]
+    },
+    "java8": {
+      "bundled": true,
+      "files": {},
+      "tar": []
+    }
+  },
+  "schema": 1,
+  "upstream": {
+    "fcl": {
+      "sha256": "92f09b7fdc61c18c58d2133b076a66c86e0bb09d50ad6c14d4a0ae9df36e57b5",
+      "url": "https://github.com/FCL-Team/FoldCraftLauncher/releases/download/1.3.5.5/FCL-release-1.3.5.5-arm64-v8a.apk"
+    },
+    "pojav": {
+      "sha256": "cc8479e1600e3a094d2184bbb88b19809ce41a0f8f7882aefd4527c9d032fc56",
+      "url": "https://github.com/PojavLauncherTeam/PojavLauncher/releases/download/gladiolus/PojavLauncher.apk"
+    }
+  }
+}
